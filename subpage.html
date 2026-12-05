@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self';" />
+  <title>صفحة فرعية منبثقة</title>
+  <style>
+    body{font-family:'Segoe UI',Tahoma,sans-serif;background:#f8fafc;color:#1e293b;padding:28px;margin:0}.box{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:24px}h1{margin-top:0;color:#2563eb}.meta{background:#f1f5f9;padding:12px 16px;border-radius:8px;margin:14px 0;line-height:1.8}button{background:#2563eb;color:#fff;border:0;padding:10px 16px;border-radius:8px;cursor:pointer;margin-left:8px}.sec{background:#64748b}
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1 id="sub-title">تفاصيل الصفحة الفرعية</h1>
+    <div class="meta">
+      <div><strong>رمز القسم:</strong> <span id="sub-section">-</span></div>
+      <div><strong>الحالة:</strong> <span id="sub-status">-</span></div>
+      <div><strong>ملاحظات:</strong> <span id="sub-notes">-</span></div>
+    </div>
+    <div style="margin-top:20px"><button id="print-page">طباعة هذه الصفحة</button><button class="sec" id="close-window">إغلاق النافذة</button></div>
+  </div>
+  <script src="./subpage.js"></script>
+</body>
+</html>
